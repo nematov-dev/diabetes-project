@@ -69,4 +69,4 @@ The final Logistic Regression model demonstrates a strong ability to classify he
 ## 🚀 How to Use
 1. **Clone the repo:**
    ```bash
-   git clone [https://github.com/yourusername/diabetes-prediction.git](https://github.com/yourusername/diabetes-prediction.git)
+   git clone [https://github.com/nematov-dev/diabetes-project.git](https://github.com/nematov-dev/diabetes-project.git)
